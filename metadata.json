@@ -1,0 +1,6 @@
+{
+  "name": "MockPrep AI",
+  "description": "A complete full-stack AI Mock Interview Platform that generates custom technical, HR, and managerial questions and provides structured, scored feedback on answers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
